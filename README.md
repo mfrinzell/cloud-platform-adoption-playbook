@@ -23,48 +23,45 @@ Failure modes in infrastructure programs are predictable. The teams that find th
 
 ## What's in this playbook
 
-### [Frameworks](./frameworks/)
+### Frameworks
 Structured approaches for the program phases where ambiguity is highest.
 
 | Framework | Use when |
 |-----------|----------|
-| [Migration Readiness Assessment](./frameworks/migration-readiness-assessment.md) | Before committing to a migration timeline |
-| [Platform Adoption Curve](./frameworks/platform-adoption-curve.md) | Designing the rollout sequence and internal customer strategy |
-| [Risk & Dependency Matrix](./frameworks/risk-dependency-matrix.md) | Building the integrated program plan |
-| [Go/No-Go Decision Framework](./frameworks/go-nogo-criteria.md) | Gate reviews, cutover decisions, and rollback triggers |
+| [Migration Readiness Assessment](./migration-readiness-assessment.md) | Before committing to a migration timeline |
+| [Platform Adoption Curve](./platform-adoption-curve.md) | Designing the rollout sequence and internal customer strategy |
+| [Risk & Dependency Matrix](./risk-dependency-matrix.md) | Building the integrated program plan |
+| [Go/No-Go Decision Framework](./go-nogo-criteria.md) | Gate reviews, cutover decisions, and rollback triggers |
 
-### [Runbooks](./runbooks/)
+### Runbooks
 Operational guides for the moments that matter most.
 
 | Runbook | Use when |
 |---------|----------|
-| [Zero-Downtime Migration](./runbooks/zero-downtime-migration.md) | Planning and executing live cutovers |
-| [Rollback Playbook](./runbooks/rollback-playbook.md) | When the go/no-go says no-go |
-| [TPM Incident Response Guide](./runbooks/incident-response-tpm-guide.md) | A production incident hits during a migration window |
+| [Zero-Downtime Migration](./zero-downtime-migration.md) | Planning and executing live cutovers |
+| [Rollback Playbook](./rollback-playbook.md) | When the go/no-go says no-go |
 
-### [Chaos Readiness](./chaos-readiness/)
+### Chaos Readiness
 Pre-migration resilience assessment and failure mode catalog — built on chaos engineering principles.
 
 | Document | Purpose |
 |----------|---------|
-| [Resilience Assessment](./chaos-readiness/resilience-assessment.md) | Evaluate platform and migration plan resilience before go-live |
-| [Failure Mode Catalog](./chaos-readiness/failure-mode-catalog.md) | Common failure patterns in large-scale migrations and how to design against them |
+| [Resilience Assessment](./resilience-assessment.md) | Evaluate platform and migration plan resilience before go-live |
+| [Failure Mode Catalog](./failure-mode-catalog.md) | Common failure patterns in large-scale migrations and how to design against them |
 
-### [Templates](./templates/)
+### Templates
 Lightweight artifacts for stakeholder alignment and program communication.
 
 | Template | Purpose |
 |----------|---------|
-| [Migration Kickoff](./templates/migration-kickoff.md) | Align cross-functional teams at program start |
-| [Executive Status](./templates/executive-status-template.md) | Weekly/bi-weekly executive communication |
-| [Dependency Map](./templates/dependency-map-template.md) | Surface and track cross-team dependencies |
+| [Executive Status](./executive-status-template.md) | Weekly/bi-weekly executive communication |
 
-### [Tools](./tools/)
+### Tools
 Simple Python utilities for program tracking and readiness scoring.
 
 | Tool | Purpose |
 |------|---------|
-| [readiness-score.py](./tools/readiness-score.py) | Generate a quantified migration readiness score from assessment inputs |
+| [readiness-score.py](./readiness-score.py) | Generate a quantified migration readiness score from assessment inputs |
 
 ---
 
